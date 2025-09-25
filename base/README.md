@@ -60,7 +60,7 @@ The project has two main parts: training the model and running the API.
 
 First, you need to run the training script. This will read the persian\_emails.csv file, train the classifier, and save the complete model pipeline to a file named persian\_email\_classifier\_model.joblib.
 
-python train.py
+**python train.py**
 
 You should see output indicating the preprocessing, training, and evaluation steps, followed by a confirmation that the model was saved.
 
@@ -68,7 +68,7 @@ You should see output indicating the preprocessing, training, and evaluation ste
 
 Once the model file is created, start the FastAPI server using Uvicorn.
 
-uvicorn api:app \--reload
+**uvicorn api:app \--reload**
 
 The \--reload flag automatically restarts the server whenever you make changes to the code. The server will be running at http://127.0.0.1:8000.
 

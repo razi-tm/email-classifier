@@ -59,15 +59,15 @@ pip install \-r requirements\_parsbert.txt
 
 Run the training script. This script will download the pre-trained ParsBERT model, fine-tune it on the persian\_emails.csv dataset, and save the resulting model, tokenizer, and label encoder into the parsbert-email-classifier/ directory.
 
-**This step is computationally intensive and may take a while, especially without a GPU.**
+This step is computationally intensive and may take a while, especially without a GPU.
 
-python train.py
+**python train.py**
 
 ### **Step 2: Run the API Server**
 
 Once the fine-tuned model is saved, start the FastAPI server with Uvicorn.
 
-uvicorn api:app \--reload
+**uvicorn api:app \--reload**
 
 The server will be available at http://127.0.0.1:8000. It may take a few seconds to start as it needs to load the large ParsBERT model into memory.
 
