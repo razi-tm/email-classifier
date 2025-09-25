@@ -26,16 +26,16 @@ Training a transformer model requires more powerful libraries, including a deep 
 ### **1\. Clone the Repository and Navigate to the Folder**
 
 git clone https://github.com/razi-tm/email-classifier/  
-cd email-classifier/parsbert
+cd email-classifier/parsbert/
 
 ### **2\. Create and Activate a Virtual Environment**
 
-python3.11 \-m venv venv\_parsbert  
-source venv\_parsbert/bin/activate
+python3.11 \-m venv venv  
+source venv/bin/activate
 
 ### **3\. Install Dependencies**
 
-This version has different requirements. Install them from requirements\_parsbert.txt.
+This version has different requirements. Install them from requirements.txt
 
 **requirements\_parsbert.txt:**
 
