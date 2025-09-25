@@ -11,15 +11,6 @@ The model classifies emails into one of the following four categories:
 3. cooperation or partnership proposal (پیشنهاد همکاری)  
 4. spam/advertisement (اسپم/تبلیغات)
 
-## **Project Structure**
-
-.  
-├── persian\_emails.csv          \# The dataset for training and evaluation  
-├── train\_model.py              \# Script to train and save the classification model  
-├── main.py                     \# The FastAPI application script  
-├── requirements.txt            \# Project dependencies  
-└── README.md                   \# This file
-
 ## **How It Works**
 
 The project follows a standard machine learning pipeline:
@@ -39,21 +30,13 @@ Follow these steps to get the project running on your local machine.
 
 ### **1\. Clone the Repository**
 
-git clone \<your-repository-url\>  
-cd \<your-project-folder\>
+git clone https://github.com/razi-tm/email-classifier/  
+cd email-classifier/base/
 
 ### **2\. Create and Activate a Virtual Environment**
 
-It's highly recommended to use a virtual environment to manage project dependencies.
-
-\# Create a virtual environment  
-python \-m venv venv
-
-\# Activate it  
-\# On Windows:  
-\# venv\\Scripts\\activate  
-\# On macOS/Linux:  
-source venv/bin/activate
+python3.11 \-m venv venv\_parsbert  
+source venv\_parsbert/bin/activate
 
 ### **3\. Install Dependencies**
 
@@ -77,7 +60,7 @@ The project has two main parts: training the model and running the API.
 
 First, you need to run the training script. This will read the persian\_emails.csv file, train the classifier, and save the complete model pipeline to a file named persian\_email\_classifier\_model.joblib.
 
-python train\_model.py
+python train.py
 
 You should see output indicating the preprocessing, training, and evaluation steps, followed by a confirmation that the model was saved.
 
@@ -85,7 +68,7 @@ You should see output indicating the preprocessing, training, and evaluation ste
 
 Once the model file is created, start the FastAPI server using Uvicorn.
 
-uvicorn main:app \--reload
+uvicorn api:app \--reload
 
 The \--reload flag automatically restarts the server whenever you make changes to the code. The server will be running at http://127.0.0.1:8000.
 
@@ -117,4 +100,4 @@ The accuracy of this model is directly tied to the quality and quantity of the d
 
 * **Add More Data**: Continuously add more real-world email examples to the CSV file.  
 * **Balance the Dataset**: Ensure all categories have a similar number of examples.  
-* **Retrain Regularly**: After updating the dataset, re-run train\_model.py to create an updated model file.
+* **Retrain Regularly**: After updating the dataset, re-run train.py to create an updated model file.

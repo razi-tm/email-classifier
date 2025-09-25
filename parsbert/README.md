@@ -25,8 +25,8 @@ Training a transformer model requires more powerful libraries, including a deep 
 
 ### **1\. Clone the Repository and Navigate to the Folder**
 
-git clone \<your-repository-url\>  
-cd \<your-project-folder\>/parsbert\_project
+git clone https://github.com/razi-tm/email-classifier/  
+cd email-classifier/parsbert
 
 ### **2\. Create and Activate a Virtual Environment**
 
